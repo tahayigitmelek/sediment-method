@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Sediment: Stream → Settle → Strata</title>
+  <rect width="960" height="420" rx="16" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="water" x1="0" x2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- STREAM -->
+  <text x="40" y="44" font-size="13" font-weight="700" fill="#2563eb" letter-spacing="2">1 · STREAM</text>
+  <text x="40" y="64" font-size="13" fill="#475569">Capture fast, decide nothing</text>
+  <path d="M30,96 C110,80 180,118 270,100 L270,300 C180,318 110,282 30,300 Z" fill="url(#water)"/>
+  <g font-size="13" fill="#0f172a">
+    <rect x="52" y="116" width="196" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="66" y="141">Inbox/202612041030.md</text>
+    <rect x="52" y="168" width="196" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="66" y="193">Inbox/202612041145.md</text>
+    <rect x="52" y="220" width="196" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="66" y="245">Research Inbox: one line</text>
+  </g>
+  <circle cx="90" cy="282" r="3" fill="#94a3b8"/><circle cx="130" cy="276" r="2.5" fill="#94a3b8"/><circle cx="180" cy="286" r="3.5" fill="#94a3b8"/><circle cx="225" cy="279" r="2" fill="#94a3b8"/>
+
+  <line x1="282" y1="200" x2="352" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- SETTLE -->
+  <text x="364" y="44" font-size="13" font-weight="700" fill="#b45309" letter-spacing="2">2 · SETTLE</text>
+  <text x="364" y="64" font-size="13" fill="#475569">The AI proposes, you approve</text>
+  <rect x="364" y="96" width="250" height="204" rx="12" fill="#fffbeb" stroke="#fcd34d"/>
+  <g font-size="13" fill="#0f172a">
+    <text x="384" y="126">✂  Split: one note = one concept</text>
+    <text x="384" y="154">🏷  Title + frontmatter + origin</text>
+    <text x="384" y="182">🏠  Move home (first up map)</text>
+    <text x="384" y="210">🗺  Place in maps</text>
+    <text x="384" y="238">🔗  Link and relink</text>
+    <text x="384" y="266">✍  Your text stays verbatim</text>
+  </g>
+  <text x="489" y="326" font-size="12" fill="#92400e" text-anchor="middle">plan → approve → apply → log</text>
+
+  <line x1="626" y1="200" x2="696" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STRATA -->
+  <text x="708" y="44" font-size="13" font-weight="700" fill="#047857" letter-spacing="2">3 · STRATA</text>
+  <text x="708" y="64" font-size="13" fill="#475569">Read in layers</text>
+  <g font-size="13">
+    <rect x="708" y="96" width="220" height="44" rx="6" fill="#d1fae5"/>
+    <text x="722" y="123" fill="#064e3b" font-weight="600">Home</text>
+    <rect x="708" y="146" width="220" height="44" rx="6" fill="#a7f3d0"/>
+    <text x="722" y="173" fill="#064e3b">Area maps</text>
+    <rect x="708" y="196" width="220" height="44" rx="6" fill="#6ee7b7"/>
+    <text x="722" y="223" fill="#064e3b">Topic maps</text>
+    <rect x="708" y="246" width="220" height="54" rx="6" fill="#34d399"/>
+    <text x="722" y="270" fill="#064e3b">Atomic notes</text>
+    <text x="722" y="289" fill="#064e3b" font-size="11">raw → settled → bedrock</text>
+  </g>
+
+  <!-- maintenance loop -->
+  <path d="M818,312 C818,380 160,380 150,312" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="484" y="396" font-size="12" fill="#64748b" text-anchor="middle">Erosion check (monthly): broken links, wrong home, orphans, missing links → new proposals</text>
+</svg>

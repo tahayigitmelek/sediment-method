@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>Race condition: lost update</title>
+  <rect width="640" height="260" fill="#ffffff"/>
+  <text x="20" y="30" font-weight="700">Thread A</text>
+  <text x="20" y="200" font-weight="700">Thread B</text>
+  <line x1="100" y1="25" x2="620" y2="25" stroke="#94a3b8"/>
+  <line x1="100" y1="195" x2="620" y2="195" stroke="#94a3b8"/>
+  <rect x="120" y="40" width="130" height="30" rx="6" fill="#dbeafe"/><text x="132" y="60">read balance=100</text>
+  <rect x="200" y="150" width="130" height="30" rx="6" fill="#fef3c7"/><text x="212" y="170">read balance=100</text>
+  <rect x="300" y="40" width="130" height="30" rx="6" fill="#dbeafe"/><text x="312" y="60">write 110</text>
+  <rect x="400" y="150" width="130" height="30" rx="6" fill="#fef3c7"/><text x="412" y="170">write 110</text>
+  <text x="200" y="115" fill="#b91c1c" font-weight="700">Expected 120, got 110: one update is lost</text>
+</svg>

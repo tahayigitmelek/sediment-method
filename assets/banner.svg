@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Sediment Method: capture without thinking, let an AI place it, read in layers</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1280" height="420" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#sky)"/>
+
+    <!-- falling notes (stream) -->
+    <g opacity="0.95">
+      <g transform="translate(820 40) rotate(-8)">
+        <rect width="92" height="62" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+        <rect x="12" y="16" width="56" height="6" rx="3" fill="#bfdbfe"/>
+        <rect x="12" y="30" width="68" height="6" rx="3" fill="#dbeafe"/>
+        <rect x="12" y="44" width="40" height="6" rx="3" fill="#dbeafe"/>
+      </g>
+      <g transform="translate(965 70) rotate(10)">
+        <rect width="84" height="56" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+        <rect x="12" y="15" width="50" height="6" rx="3" fill="#bfdbfe"/>
+        <rect x="12" y="29" width="60" height="6" rx="3" fill="#dbeafe"/>
+      </g>
+      <g transform="translate(1100 30) rotate(-4)">
+        <rect width="88" height="58" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+        <rect x="12" y="15" width="44" height="6" rx="3" fill="#bfdbfe"/>
+        <rect x="12" y="29" width="64" height="6" rx="3" fill="#dbeafe"/>
+        <rect x="12" y="43" width="30" height="6" rx="3" fill="#dbeafe"/>
+      </g>
+      <g transform="translate(905 150) rotate(4)">
+        <rect width="70" height="46" rx="7" fill="#ffffff" stroke="#bfdbfe"/>
+        <rect x="10" y="13" width="44" height="5" rx="2.5" fill="#dbeafe"/>
+        <rect x="10" y="25" width="34" height="5" rx="2.5" fill="#dbeafe"/>
+      </g>
+      <g transform="translate(1050 160) rotate(-12)">
+        <rect width="64" height="42" rx="7" fill="#ffffff" stroke="#bfdbfe"/>
+        <rect x="10" y="12" width="40" height="5" rx="2.5" fill="#dbeafe"/>
+      </g>
+    </g>
+    <g fill="#93c5fd">
+      <circle cx="860" cy="200" r="3"/><circle cx="1000" cy="215" r="2.5"/><circle cx="1150" cy="190" r="3.5"/>
+      <circle cx="940" cy="225" r="2"/><circle cx="1210" cy="140" r="2.5"/><circle cx="790" cy="150" r="2"/>
+    </g>
+
+    <!-- sediment layers (strata) -->
+    <path d="M0,250 C200,230 400,262 640,246 C880,230 1080,258 1280,240 L1280,420 L0,420 Z" fill="#fde68a"/>
+    <path d="M0,285 C220,270 420,296 660,282 C900,268 1100,292 1280,278 L1280,420 L0,420 Z" fill="#fcd34d"/>
+    <path d="M0,320 C240,306 440,330 680,318 C920,306 1110,326 1280,314 L1280,420 L0,420 Z" fill="#f59e0b"/>
+    <path d="M0,356 C260,344 460,364 700,354 C940,344 1120,362 1280,352 L1280,420 L0,420 Z" fill="#b45309"/>
+    <path d="M0,390 C280,382 480,396 720,388 C960,380 1130,394 1280,386 L1280,420 L0,420 Z" fill="#78350f"/>
+
+    <g font-size="13" font-weight="600" letter-spacing="1.5">
+      <text x="1250" y="272" text-anchor="end" fill="#92400e">INBOX · RAW</text>
+      <text x="1250" y="306" text-anchor="end" fill="#78350f">NOTES · SETTLED</text>
+      <text x="1250" y="342" text-anchor="end" fill="#fffbeb">TOPIC MAPS</text>
+      <text x="1250" y="377" text-anchor="end" fill="#fffbeb">AREA MAPS</text>
+      <text x="1250" y="410" text-anchor="end" fill="#fde68a">BEDROCK</text>
+    </g>
+
+    <!-- title -->
+    <text x="72" y="118" font-size="76" font-weight="800" fill="#0f172a" letter-spacing="-1.5">Sediment</text>
+    <text x="76" y="160" font-size="26" font-weight="500" fill="#1e3a8a">An AI-assisted method for personal knowledge</text>
+    <g font-size="18" fill="#334155">
+      <text x="76" y="208"><tspan font-weight="700" fill="#2563eb">Stream</tspan> · capture fast</text>
+      <text x="282" y="208"><tspan font-weight="700" fill="#b45309">Settle</tspan> · AI places, you approve</text>
+      <text x="584" y="208"><tspan font-weight="700" fill="#047857">Strata</tspan> · read in layers</text>
+    </g>
+  </g>
+</svg>
